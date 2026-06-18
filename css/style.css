@@ -1,0 +1,137 @@
+/* 全局重置 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "微软雅黑", sans-serif;
+}
+body {
+    background-color: #f5f7fa;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 导航栏 */
+.nav {
+    width: 100%;
+    height: 60px;
+    background-color: #1e88e5;
+    line-height: 60px;
+}
+.nav ul {
+    width: 1000px;
+    margin: 0 auto;
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+}
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+.nav a:hover {
+    color: #ffd54f;
+}
+
+/* 横幅 */
+.banner {
+    width: 100%;
+    height: 350px;
+    background: url("../img/banner.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 42px;
+    font-weight: bold;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.5);
+}
+
+/* 内容容器 */
+.container {
+    width: 1000px;
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.container h2 {
+    color: #1e88e5;
+    margin-bottom: 20px;
+    border-left: 4px solid #1e88e5;
+    padding-left: 10px;
+}
+
+/* 卡片布局 */
+.card-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+.card {
+    width: 30%;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.card h3 {
+    padding: 10px 15px;
+    font-size: 18px;
+}
+.card p {
+    padding: 0 15px 15px;
+    font-size: 14px;
+    color: #666;
+}
+
+/* 页脚 */
+.footer {
+    width: 100%;
+    padding: 20px 0;
+    background-color: #333;
+    color: #ccc;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+/* ========== 修正后精灵图样式（字母完整不裁切） ========== */
+.name-letter {
+    width: 130px;
+    height: 130px;
+    margin: 0 auto 10px;
+    background-image: url("../img/letter-sprite.jpg");
+    background-repeat: no-repeat;
+    /* 等比缩小背景图：总高度650px，5行字母每行刚好130px，匹配容器高度 */
+    background-size: auto 650px;
+}
+
+/* L：第3行第1个 */
+.letter-l { background-position: 25px -250px; }
+
+/* M：第3行第2个 */
+.letter-m { background-position: -110px -260px; }
+
+/* H：第2行第3个 */
+.letter-h { background-position: -250px -150px; 
+                 background-size: auto 800px;}
+
+/* W：第5行第2个 */
+.letter-w { background-position: -110px -520px; }
+
+/* Y：第5行第4个 */
+.letter-y { background-position: -440px -650px;  
+                 background-size: auto 800px;}
